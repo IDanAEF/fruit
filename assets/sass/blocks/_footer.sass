@@ -1,0 +1,61 @@
+@use 'base/variables' as *
+
+.footer
+    padding-bottom: 24px !important
+    border-top: 1px solid $darkGray
+    &__bott
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 20px
+    &__logo 
+        display: flex
+        width: 48px
+        min-width: 48px
+    &__top 
+        display: flex
+        align-items: center
+        gap: 24px
+        justify-content: space-between
+        .form 
+            position: relative
+            display: flex
+            align-items: center
+            gap: 18px
+            flex: 1
+            justify-content: flex-end
+            .form-label
+                max-width: 430px
+    &__middle
+        display: flex
+        align-items: flex-start
+        gap: 24px
+        justify-content: space-between
+        &-left 
+            display: flex
+            flex-direction: column
+            max-width: 312px
+            & > *
+                margin-bottom: 24px
+                &:last-child
+                    margin-bottom: 0 !important
+    &__nav 
+        ul 
+            list-style-type: none
+            li 
+                margin-bottom: 16px
+                &:last-child
+                    margin-bottom: 0 !important
+    &__social
+        display: flex
+        gap: 16px
+        a 
+            display: flex
+            img 
+                width: 40px
+                min-width: 40px
+                transition: 0.4s filter
+                filter: brightness(0)
+            &:hover 
+                img 
+                    filter: none

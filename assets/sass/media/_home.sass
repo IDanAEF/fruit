@@ -1,0 +1,77 @@
+@use 'base/variables' as *
+
+@media (max-width: 1200px)
+    .home
+        &__promo 
+            padding: 40px 0px
+            &-text 
+                max-width: 430px
+            &-icons, &-text .btn 
+                margin-top: 24px
+        &__catalog
+            &-cards
+                grid-template: auto / repeat(4, 1fr)
+                gap: 16px
+                &-item 
+                    .info-name 
+                        min-height: 50px
+        &__sections, &__brands
+            &-cards
+                gap: 16px
+        &__sections
+            &-cards
+                &-item 
+                    padding: 16px
+        &__about
+            &-wrap 
+                padding: 16px
+        &__banner
+            &-wrap 
+                padding: 40px 0px
+            &-text 
+                .btn 
+                    margin-top: 20px
+@media (max-width: 992px)
+    .home
+        &__promo 
+            &-text
+                max-width: 390px
+@media (max-width: 768px)
+    .home
+        &__promo
+            &-image 
+                width: 36%
+        &__about 
+            &-bott 
+                flex-direction: column
+                gap: 12px
+        &__catalog, &__brands
+            &-cards 
+                grid-template: auto / repeat(3, 1fr)
+        &__sections
+            &-cards
+                grid-template: auto / 1fr 1fr
+                &-item 
+                    &.item
+                        &5, &6
+                            grid-column: 1 / 3
+@media (max-width: 576px)
+    .home
+        &__about 
+            &-top 
+                flex-direction: column
+        &__catalog
+            &-cards
+                grid-template: auto / 1fr 1fr
+                &-item 
+                    .info-bott
+                        flex-direction: column
+                        .btn
+                            width: 100%
+        &__sections
+            &-cards
+                &-item 
+                    font-size: 16px
+        &__brands
+            &-cards
+                grid-template: auto / 1fr 1fr

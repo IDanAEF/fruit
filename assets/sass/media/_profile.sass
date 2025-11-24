@@ -1,0 +1,24 @@
+@use 'base/variables' as *
+
+@media (max-width: 992px)
+    .profile 
+        .how__content-wrap
+            gap: 24px
+        &__cards
+            &-list 
+                grid-template: auto / 1fr 1fr
+            &-used 
+                .card-image 
+                    padding: 16px
+                    gap: 16px
+@media (max-width: 576px)
+    .profile
+        &__cards 
+            max-width: 100%
+            &-used 
+                width: 100%
+                max-width: 312px
+        &__orders
+            &-item 
+                .order-top
+                    flex-direction: column

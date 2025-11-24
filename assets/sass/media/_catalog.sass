@@ -1,0 +1,36 @@
+@use 'base/variables' as *
+
+@media (max-width: 1200px)
+    .catalog
+        &__list
+            &-body
+                &-cards
+                    grid-template: auto / repeat(3,1fr)
+                    gap: 16px
+        &__banner
+            height: 220px
+        &__sections
+            &-cards
+                grid-template: auto / repeat(3,1fr)
+                gap: 16px
+@media (max-width: 768px)
+    .catalog
+        &__list
+            &-filter 
+                display: none
+        &__sections
+            &-cards
+                &-item 
+                    padding: 12px
+                    min-height: 120px
+@media (max-width: 576px)
+    .catalog
+        &__list
+            &-body
+                &-cards
+                    grid-template: auto / repeat(2, 1fr)
+        &__sections
+            &-cards
+                grid-template: auto / repeat(2,1fr)
+                &-item 
+                    font-size: 16px

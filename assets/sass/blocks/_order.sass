@@ -1,0 +1,39 @@
+@use 'base/variables' as *
+
+.order
+    .product__info-tabs
+        width: 100%
+    &__forms 
+        margin-top: 32px
+        &-item 
+            display: none
+            &.active 
+                display: block
+    &__payment 
+        display: grid
+        grid-template: auto / repeat(3, 1fr)
+        gap: 24px
+        &-item 
+            border-radius: 8px
+            padding: 16px
+            background: $lightGray
+            transition: 0.4s all
+            border: 2px solid transparent
+            display: flex
+            flex-direction: column
+            gap: 8px 
+            cursor: pointer
+            justify-content: center
+            svg 
+                width: 24px
+            img 
+                width: 100%
+            &:hover, &.active
+                border: 2px solid $color
+    &__next
+        &-text 
+            max-width: 376px
+            margin: 0 auto
+            text-align: center
+            .btn 
+                width: 100%

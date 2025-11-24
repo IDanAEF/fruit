@@ -1,0 +1,34 @@
+@use 'base/variables' as *
+
+@media (max-width: 1200px)
+    .cart
+        &__content
+            &-side
+                width: 320px
+                max-width: 100%
+                &-wrap 
+                    padding: 16px
+                    gap: 16px
+            &-body 
+                .cart
+                    &-item
+                        &, &-right 
+                            gap: 16px
+@media (max-width: 992px)
+    .cart
+        &__content
+            &-body 
+                .cart
+                    &-item
+                        flex-direction: column
+                        &-right 
+                            margin-left: auto
+@media (max-width: 768px)
+    .cart
+        &__content
+            &-wrap 
+                align-items: center
+                flex-direction: column
+            &-body 
+                max-width: 100%
+                width: 100%

@@ -1,0 +1,120 @@
+@use 'base/variables' as *
+
+@media (max-width: 1200px)
+    .default-text
+        h2, h3, h4, h5, h6
+            margin-top: 24px
+            margin-bottom: 16px
+        p 
+            margin: 16px 0px
+        table
+            margin: 16px 0px
+            td 
+                padding: 5px
+        ol, ul 
+            margin: 16px 0px
+    body 
+        font-size: 14px
+    h1
+        font-size: 24px
+    h2
+        font-size: 20px
+    h3
+        font-size: 16px
+    h4, h5, h6 
+        font-size: 14px
+    .text
+        &_fz 
+            &14, &16
+                font-size: 14px
+            &18
+                font-size: 16px
+            &20
+                font-size: 18px
+            &24
+                font-size: 20px
+            &32
+                font-size: 24px
+    .page
+        &__block
+            padding-top: 35px
+            padding-bottom: 35px
+            &.pt100
+                padding-top: 70px
+            &.pb100 
+                padding-bottom: 70px
+            &-title 
+                margin-bottom: 24px
+        &__title 
+            margin-bottom: 24px
+        &__breadcrumbs
+            margin: 8px 0px 24px
+            &-wrap 
+                img
+                    width: 16px
+                    min-width: 16px
+    .header
+        &__top .container, &__nav ul, &__right, &__bott .container
+            gap: 16px
+        &__links 
+            gap: 16px
+        &__bott 
+            padding: 10px 0px
+@media (max-width: 992px) 
+    .container
+        padding-left: 25px
+        padding-right: 25px
+    .btn 
+        padding: 10px 12px
+        &.big
+            padding: 14px 18px
+    .header
+        &__nav 
+            display: none
+        &__bott 
+            .btn-menu
+                padding: 10px
+                width: 265px
+                min-width: 265px
+                a
+                    padding: 8px
+    .footer
+        &__middle
+            flex-wrap: wrap
+            &-left 
+                width: 100%
+                max-width: unset
+                & > * 
+                    margin-bottom: 10px
+@media (max-width: 768px) 
+    .footer
+        &__top 
+            gap: 10px
+        &__bott 
+            gap: 10px 
+            flex-direction: column
+            align-items: flex-start
+@media (max-width: 576px) 
+    .container
+        padding-left: 15px
+        padding-right: 15px
+    .header
+        &__bott 
+            .form 
+                display: none
+        &__right 
+            & > a 
+                span 
+                    display: none
+    .footer
+        &__top 
+            .form 
+                flex-direction: column
+    .form
+        &-group 
+            margin-bottom: 24px
+        &-label, &-row, &-title
+            margin-bottom: 16px
+        &-row 
+            grid-template: auto / 1fr
+            gap: 16px

@@ -1,0 +1,56 @@
+@use 'base/variables' as *
+
+@media (max-width: 1200px)
+    .how
+        &__content
+            &-blocks
+                &-item 
+                    padding: 16px
+                &-row 
+                    padding-bottom: 16px
+                    margin-bottom: 16px
+                    .blocks-wrap 
+                        gap: 16px
+                        margin-bottom: 16px
+                        &-left 
+                            width: 180px
+                        &-plash 
+                            padding: 10px
+            &-nav 
+                padding: 0px 16px
+                .nav-item, a
+                    padding: 16px 0px
+@media (max-width: 992px)
+    .how
+        &__content
+            &-blocks
+                &-item 
+                    margin-bottom: 24px
+@media (max-width: 768px)
+    .how
+        &__content
+            &-wrap 
+                gap: 16px
+                flex-direction: column
+            &-nav
+                width: 100%
+            &-blocks 
+                width: 100%
+                &-item 
+                    .table
+                        max-width: calc(100vw - 86px)
+                        overflow: auto
+                        margin-bottom: 10px
+                        &-row 
+                            margin-bottom: 16px
+                            width: 700px
+@media (max-width: 576px)
+    .how
+        &__content
+            &-blocks
+                &-row 
+                    .blocks-wrap
+                        flex-direction: column
+                &-item 
+                    .table
+                        max-width: calc(100vw - 62px)

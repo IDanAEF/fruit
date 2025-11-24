@@ -1,0 +1,164 @@
+@use 'base/variables' as *
+
+.profile
+    .how__content
+        &-wrap 
+            gap: 64px
+    &__settings
+        .btn 
+            max-width: 376px
+    &__cards
+        max-width: 760px
+        &-list 
+            display: grid
+            grid-template: auto / repeat(4, 1fr)
+            gap: 16px
+            .card
+                &-item 
+                    &-image 
+                        position: relative
+                        width: 100%
+                        aspect-ratio: 1.61
+                        padding: 16px
+                        overflow: hidden
+                        border-radius: 8px
+                        display: flex
+                        align-items: flex-end
+                        color: $white
+                        margin-bottom: 8px
+                        span 
+                            position: relative
+                            font-weight: 600
+                    & > span 
+                        text-align: center
+                        display: block
+        &-used 
+            width: 312px
+            max-width: 100%
+            .card
+                &-image 
+                    width: 100%
+                    aspect-ratio: 1.6
+                    position: relative
+                    border-radius: 8px
+                    overflow: hidden
+                    padding: 24px
+                    display: flex
+                    flex-direction: column
+                    gap: 30px 
+                    justify-content: flex-end
+                    strong, span 
+                        position: relative
+                &-progress 
+                    margin-top: 16px
+                    width: 100%
+                    &-line
+                        width: 100%
+                        height: 8px
+                        border-radius: 8px
+                        background: $middleGray
+                        span 
+                            border-radius: 8px
+                            height: 100%
+                            background: $color
+                            width: 0
+                            display: block
+                    &-nums 
+                        margin-top: 8px
+                        width: 100%
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        gap: 8px
+    &__orders
+        &-item 
+            padding-bottom: 24px
+            margin-bottom: 24px
+            border-bottom: 1px solid $middleGray
+            max-width: 650px
+            &:last-child
+                padding-bottom: 0 !important
+                margin-bottom: 0 !important
+                border-bottom: none !important
+            .btn 
+                width: 100%
+                max-width: 376px
+            .order
+                &-status
+                    &-wrap 
+                        position: relative
+                    &-title 
+                        margin-bottom: 24px
+                    &-item 
+                        display: flex
+                        align-items: center
+                        gap: 8px
+                        color: $darkGray
+                        margin-bottom: 16px
+                        position: relative
+                        &::before
+                            content: ''
+                            border-left: 1px dashed $darkGray
+                            position: absolute
+                            left: 12px
+                            height: calc(100% + 16px)
+                            top: 0
+                        &:last-child
+                            margin-bottom: 0 !important
+                            &::before
+                                display: none
+                        .dot 
+                            width: 24px
+                            height: 24px
+                            min-width: 24px
+                            border-radius: 100%
+                            border: 2px solid $darkGray
+                            position: relative
+                            display: flex
+                            align-items: center
+                            justify-content: center 
+                            background: $white
+                            &::before 
+                                content: ''
+                                width: 63%
+                                height: 63%
+                                border: 2px solid $darkGray
+                                border-radius: 100%
+                        &.active 
+                            color: $black
+                            &::before
+                                border-left: 1px dashed $color
+                            .dot
+                                border: 2px solid $color
+                                &::before 
+                                    border: 2px solid $color
+                                    background: $color
+                &-top
+                    display: flex
+                    align-items: flex-start
+                    gap: 24px
+                    &-images 
+                        width: 200px
+                        display: grid
+                        grid-template: auto / repeat(4, 1fr)
+                        gap: 2px
+                        a 
+                            display: flex
+                            border-radius: 8px 
+                            position: relative
+                            width: 100%
+                            aspect-ratio: 1
+                            opacity: 0.5
+                            overflow: hidden
+                            &:first-child
+                                grid-column: 1 / 3
+                                grid-row: 1 / 3
+                            &:hover 
+                                opacity: 1
+                    &-descr 
+                        max-width: 200px
+                        display: flex
+                        flex-direction: column
+                        gap: 16px
+                    &-price 
+                        margin-left: auto

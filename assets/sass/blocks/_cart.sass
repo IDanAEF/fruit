@@ -1,0 +1,101 @@
+@use 'base/variables' as *
+
+.cart
+    &__content
+        &-empty
+            width: 100%
+            max-width: 424px
+            margin: 0 auto
+            display: flex
+            flex-direction: column
+            align-items: center
+            gap: 32px
+            img 
+                width: 193px
+            .btn 
+                width: 100%
+        &-wrap
+            display: flex
+            align-items: flex-start
+            justify-content: space-between
+            gap: 24px 
+        &-body 
+            flex: 1
+            max-width: 760px
+            .cart
+                &-item 
+                    gap: 24px
+                    justify-content: space-between
+                    padding-bottom: 16px
+                    margin-bottom: 16px
+                    border-bottom: 1px solid $middleGray
+                    &:last-child
+                        margin-bottom: 0
+                    &, &-left, &-right
+                        display: flex
+                        align-items: flex-start
+                    &-left 
+                        gap: 16px
+                    &-right 
+                        gap: 24px
+                    &-image 
+                        display: flex
+                        position: relative
+                        width: 100px
+                        min-width: 100px
+                        aspect-ratio: 1
+                    &-name 
+                        & > a 
+                            display: block
+                            margin-bottom: 16px
+                    &-price 
+                        display: flex
+                        flex-direction: column
+                        align-items: flex-end
+                        gap: 16px
+                    &-btns 
+                        display: flex
+                        gap: 8px
+                        span 
+                            border-radius: 4px
+                            background: $lightGray
+                            padding: 4px
+                            transition: 0.4s all
+                            display: flex
+                            cursor: pointer
+                            img 
+                                width: 24px
+                                min-width: 24px
+                            &:hover, &.active 
+                                background: $color
+        &-side 
+            width: 424px
+            .how__content-nav
+                width: 100%
+                max-width: 100%
+            &-wrap
+                border-radius: 16px
+                padding: 24px
+                box-shadow: 16px 13px 24px 0 rgba(133, 133, 133, 0.02), -16px -13px 24px 0 rgba(133, 133, 133, 0.02), 2px 1px 10px 0 rgba(133, 133, 133, 0.05), -2px -1px 10px 0 rgba(133, 133, 133, 0.05), 7px 6px 18px 0 rgba(133, 133, 133, 0.04), -7px -6px 18px 0 rgba(133, 133, 133, 0.04)
+                background: $white
+                display: flex
+                flex-direction: column
+                gap: 32px
+                & > .form-label
+                    margin: 0
+                .btn 
+                    width: 100%
+                .side
+                    &-points 
+                        display: flex
+                        flex-direction: column
+                        gap: 16px
+                        & > span 
+                            display: flex
+                            align-items: center
+                            gap: 8px 
+                            justify-content: space-between
+                        .plash
+                            border-radius: 4px
+                            padding: 0px 4px
+                            background: #ffeba1

@@ -1,0 +1,54 @@
+@use 'base/variables' as *
+    
+@media (max-width: 1200px) 
+    .product
+        &__promo
+            &-images 
+                &-thumbs
+                    width: 70px
+                    gap: 8px
+            &-info 
+                .promo-title
+                    &-rank 
+                        width: 100%
+                    &-bott
+                        flex-direction: column
+                        align-items: flex-start
+        &__info
+            &-item
+                &, .reviews-side
+                    padding: 16px
+                .faq-wrap
+                    max-width: 400px
+                .char-table
+                    gap: 16px
+@media (max-width: 993px)
+    .product
+        &__promo
+            &-images, &-info 
+                width: 100%
+                max-width: 100%
+            &-wrap 
+                flex-direction: column
+@media (max-width: 768px)
+    .product
+        &__info
+            &-item 
+                .char-table
+                    grid-template: auto / 1fr
+                .reviews-wrap 
+                    flex-direction: column-reverse
+                .faq-wrap, .reviews-side 
+                    width: 100%
+                    max-width: 100%
+@media (max-width: 576px)
+    .product
+        &__promo
+            &-images 
+                &-thumbs
+                    width: 55px
+            &-info 
+                .promo-price-top
+                    gap: 16px
+                    flex-direction: column
+                    align-items: flex-start
